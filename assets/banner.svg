@@ -63,9 +63,6 @@
 
     <text x="68" y="182" font-family="'Segoe UI','SF Pro Display',Arial,sans-serif" font-size="108" font-weight="800" letter-spacing="16" fill="#5EEAD4" opacity="0.55" filter="url(#soft)">SHI</text>
     <text x="68" y="182" font-family="'Segoe UI','SF Pro Display',Arial,sans-serif" font-size="108" font-weight="800" letter-spacing="16" fill="url(#title)">SHI</text>
-    <rect x="300" y="104" width="20" height="74" rx="3" fill="#5EEAD4">
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.8s" repeatCount="indefinite"/>
-    </rect>
 
     <rect x="70" y="204" width="240" height="3" rx="1.5" fill="url(#bar)"/>
     <text x="70" y="238" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="16" font-weight="600" letter-spacing="4.5" fill="#7DD3FC">CODE ENTHUSIAST</text>
