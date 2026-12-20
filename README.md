@@ -8,7 +8,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h3 align="center">◈ 精选项目 <sub>· SELECTED WORKS</sub></h3>
+<h3 align="center">◈ 精选项目</h3>
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h3 align="center">◈ 代码足迹 <sub>· ACTIVITY &amp; INSIGHTS</sub></h3>
+<h3 align="center">◈ 代码足迹</h3>
 
 <br/>
 
